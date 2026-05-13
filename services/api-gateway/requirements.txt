@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+pymongo
+kafka-python
+pydantic[email]

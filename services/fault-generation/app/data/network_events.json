@@ -1,0 +1,1906 @@
+[
+  {
+    "alarm_id": "aed0d7f3-dda2-47e1-b419-571b2f64e114",
+    "alarm_key": "s2_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-1",
+    "device_name": "s2",
+    "host_name": "s2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.96.21.200",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:26.692793+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "10f576db-35bf-4356-8888-b1b5945dfac9",
+    "alarm_key": "pc3_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-3",
+    "device_name": "pc3",
+    "host_name": "pc3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.147.100.204",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:43:28.708383+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 41
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "01cbd00d-9384-4712-9c9a-869c0e17f08b",
+    "alarm_key": "agg-1_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-1",
+    "host_name": "agg-1.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.145.217.113",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:43:30.727084+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 158
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "66394951-e108-453c-8979-b63c5340f382",
+    "alarm_key": "acc-2_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "agg-1",
+    "device_name": "acc-2",
+    "host_name": "acc-2.lab.local",
+    "device_role": "access",
+    "device_ip": "10.96.57.241",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:43:32.748180+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 89
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "4f25fc9a-a0b6-4927-a561-2062c0392cf4",
+    "alarm_key": "pc6_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc6",
+    "host_name": "pc6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.82.6.72",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:34.764302+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "57c72c45-017e-4c4d-b43f-e3089bcc2066",
+    "alarm_key": "s2_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "acc-1",
+    "device_name": "s2",
+    "host_name": "s2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.243.167.124",
+    "device_interface": "ge-0/0/3",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:43:36.782203+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 84.23,
+      "latency_ms": 276.2,
+      "packet_loss_percent": 3.6
+    },
+    "message": "High CPU 84.23%, Latency 276.2ms"
+  },
+  {
+    "alarm_id": "fe5bb867-8b45-4c2a-9041-d6ff1b074cdf",
+    "alarm_key": "s5_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.23.145.34",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:38.801164+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "d2727362-41d6-4daf-abb7-ed8035d040bd",
+    "alarm_key": "pc1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-1",
+    "device_name": "pc1",
+    "host_name": "pc1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.55.135.215",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:40.831447+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "0e7de9c5-6d2b-4171-9ff3-7177b0581078",
+    "alarm_key": "s3_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "acc-2",
+    "device_name": "s3",
+    "host_name": "s3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.219.151.143",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:43:42.850311+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 50
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "e2c3bdba-2dce-447c-ad31-1f8af5f5c82b",
+    "alarm_key": "pc2_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-2",
+    "device_name": "pc2",
+    "host_name": "pc2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.164.22.128",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:43:44.867324+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 174
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "2cba5919-d028-4f60-b99a-840efb8f3f3c",
+    "alarm_key": "core-1_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": null,
+    "device_name": "core-1",
+    "host_name": "core-1.lab.local",
+    "device_role": "core",
+    "device_ip": "10.217.140.220",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:43:46.883150+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 120
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "9cca7f29-06d1-420a-8031-54ead75a5a13",
+    "alarm_key": "acc-3_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "agg-2",
+    "device_name": "acc-3",
+    "host_name": "acc-3.lab.local",
+    "device_role": "access",
+    "device_ip": "10.92.175.151",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:48.896455+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "7c1fd2c9-13df-4670-b72f-a99a1b18d446",
+    "alarm_key": "agg-2_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "core-1",
+    "device_name": "agg-2",
+    "host_name": "agg-2.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.117.147.141",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:50.923784+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "e8c0d42f-c690-417d-b194-b42f2bd76ccd",
+    "alarm_key": "pc3_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-3",
+    "device_name": "pc3",
+    "host_name": "pc3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.219.57.17",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:52.968885+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "78464ec0-107e-4e1b-9af6-6788e8fdd270",
+    "alarm_key": "core-1_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": null,
+    "device_name": "core-1",
+    "host_name": "core-1.lab.local",
+    "device_role": "core",
+    "device_ip": "10.20.126.234",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:54.999915+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "388b8e1c-533c-4d63-a7b1-6057e26b8728",
+    "alarm_key": "pc6_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc6",
+    "host_name": "pc6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.70.208.235",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:43:57.019409+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 109
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "aa047c7c-154e-4f98-b793-a4e3cbbed733",
+    "alarm_key": "agg-1_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "core-1",
+    "device_name": "agg-1",
+    "host_name": "agg-1.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.89.244.182",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:43:59.039164+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "d649325c-6a3c-4607-8f9f-973c0e989f36",
+    "alarm_key": "acc-4_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "agg-2",
+    "device_name": "acc-4",
+    "host_name": "acc-4.lab.local",
+    "device_role": "access",
+    "device_ip": "10.93.253.234",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:01.060840+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "daa0b785-0eb0-4ec5-bd7e-8c31c354cbe1",
+    "alarm_key": "pc2_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "acc-2",
+    "device_name": "pc2",
+    "host_name": "pc2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.233.20.22",
+    "device_interface": "ge-0/0/1",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:44:03.079339+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 87.16,
+      "latency_ms": 275.1,
+      "packet_loss_percent": 3.43
+    },
+    "message": "High CPU 87.16%, Latency 275.1ms"
+  },
+  {
+    "alarm_id": "30683c1b-fda8-4e90-ac8f-bda97186ba05",
+    "alarm_key": "s5_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.160.209.207",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:05.095206+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 157
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "bb9eaf45-3bb3-4819-8e60-3f86eb04ae64",
+    "alarm_key": "core-1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": null,
+    "device_name": "core-1",
+    "host_name": "core-1.lab.local",
+    "device_role": "core",
+    "device_ip": "10.116.171.77",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:07.114479+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "61e2d11c-93f9-41bf-9bbe-31942559cac7",
+    "alarm_key": "s3_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-2",
+    "device_name": "s3",
+    "host_name": "s3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.114.193.82",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:09.132820+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 172
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "a5398443-6011-4772-a46b-ef5e2be36551",
+    "alarm_key": "acc-2_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "agg-1",
+    "device_name": "acc-2",
+    "host_name": "acc-2.lab.local",
+    "device_role": "access",
+    "device_ip": "10.96.26.149",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:11.182190+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "dc89b346-2d53-4c56-a020-745d863bccc0",
+    "alarm_key": "pc3_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-3",
+    "device_name": "pc3",
+    "host_name": "pc3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.82.215.189",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:13.202859+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 171
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "fc9d3dfe-6221-46ac-8ad2-8d1df37bc343",
+    "alarm_key": "pc6_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc6",
+    "host_name": "pc6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.223.203.2",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:15.222340+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "33e567a1-6f2a-4927-a5fe-7ae44965a142",
+    "alarm_key": "acc-4_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "agg-2",
+    "device_name": "acc-4",
+    "host_name": "acc-4.lab.local",
+    "device_role": "access",
+    "device_ip": "10.206.14.213",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:17.238397+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "1fe39b61-497e-48ad-962f-92b7fc215e47",
+    "alarm_key": "s1_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-1",
+    "device_name": "s1",
+    "host_name": "s1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.96.179.150",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:19.254668+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "b563df61-dac6-4585-b669-58e207d234ee",
+    "alarm_key": "s4_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-2",
+    "device_name": "s4",
+    "host_name": "s4.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.129.197.217",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:21.273918+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "0481fce5-33c9-4fbe-80ff-a491fe211373",
+    "alarm_key": "core-1_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": null,
+    "device_name": "core-1",
+    "host_name": "core-1.lab.local",
+    "device_role": "core",
+    "device_ip": "10.94.250.201",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:23.324499+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 27
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "20f32a91-706d-4dcf-8a9a-5330f43b0475",
+    "alarm_key": "s3_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-2",
+    "device_name": "s3",
+    "host_name": "s3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.236.250.175",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:25.343091+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "1dee8fb1-f060-42a0-a3ea-d535ad6c8a52",
+    "alarm_key": "s4_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-2",
+    "device_name": "s4",
+    "host_name": "s4.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.197.201.108",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:27.362807+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "8449f0b8-5e13-4ed4-8080-a9a62b9ed4c7",
+    "alarm_key": "pc1_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-1",
+    "device_name": "pc1",
+    "host_name": "pc1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.72.239.78",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:29.380291+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 29
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "a2ba7d9d-0f91-4ce1-b66b-bca4ed3fc175",
+    "alarm_key": "s6_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-4",
+    "device_name": "s6",
+    "host_name": "s6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.42.161.248",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:31.410187+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "d38e8680-af38-4a10-9732-0e2164c1fc9b",
+    "alarm_key": "s6_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "acc-4",
+    "device_name": "s6",
+    "host_name": "s6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.161.51.163",
+    "device_interface": "ge-0/0/3",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:44:33.430933+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 81.07,
+      "latency_ms": 283.7,
+      "packet_loss_percent": 3.51
+    },
+    "message": "High CPU 81.07%, Latency 283.7ms"
+  },
+  {
+    "alarm_id": "9418aeee-dae8-459b-aa3e-ee8d76d07c43",
+    "alarm_key": "s1_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-1",
+    "device_name": "s1",
+    "host_name": "s1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.125.242.153",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:35.450207+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 107
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "68608370-456a-4aa1-899b-bd468a60211a",
+    "alarm_key": "pc6_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc6",
+    "host_name": "pc6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.9.18.239",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:37.467198+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 148
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "51cc7f3f-9e4b-40d0-a3a3-547b7859085c",
+    "alarm_key": "pc3_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-3",
+    "device_name": "pc3",
+    "host_name": "pc3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.157.233.122",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:39.484251+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "aefe60e3-d65d-463e-bf70-b3be5d6533db",
+    "alarm_key": "pc4_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-3",
+    "device_name": "pc4",
+    "host_name": "pc4.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.155.97.240",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:41.501892+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "d4e62420-2c09-4a2a-9cb5-716bf1a4ef7d",
+    "alarm_key": "pc5_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc5",
+    "host_name": "pc5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.16.219.52",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:43.525418+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 89
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "ea264bb1-257a-47b8-b079-6513b4392d68",
+    "alarm_key": "s4_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-2",
+    "device_name": "s4",
+    "host_name": "s4.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.189.86.248",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:45.574032+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "0521a4fd-51a5-4217-ac45-aa0435a0f9f0",
+    "alarm_key": "s5_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.43.127.247",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:47.799869+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 148
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "6b2cc710-2f8d-4816-8131-18316e35bd3d",
+    "alarm_key": "pc5_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc5",
+    "host_name": "pc5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.57.216.108",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:49.874354+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 29
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "1cd4a8d4-5b1b-40d9-a5b5-2580f2dca76b",
+    "alarm_key": "agg-2_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-2",
+    "host_name": "agg-2.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.138.83.211",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:44:52.134677+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "4197b475-5cb7-404a-a1f1-43042075ded2",
+    "alarm_key": "pc2_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-2",
+    "device_name": "pc2",
+    "host_name": "pc2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.121.163.147",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:54.310373+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 170
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "ea51b0ca-1564-4380-8ac7-5c8abc46380f",
+    "alarm_key": "agg-1_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-1",
+    "host_name": "agg-1.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.113.7.188",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:44:56.363994+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 17
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "f1d8ec82-b72e-4013-a35c-f7a722e6163f",
+    "alarm_key": "core-1_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": null,
+    "device_name": "core-1",
+    "host_name": "core-1.lab.local",
+    "device_role": "core",
+    "device_ip": "10.139.138.80",
+    "device_interface": "ge-0/0/1",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:44:58.539977+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 96.03,
+      "latency_ms": 193.7,
+      "packet_loss_percent": 2.03
+    },
+    "message": "High CPU 96.03%, Latency 193.7ms"
+  },
+  {
+    "alarm_id": "5f14e07d-a899-488a-97d9-2cfdc8095fbf",
+    "alarm_key": "s2_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-1",
+    "device_name": "s2",
+    "host_name": "s2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.25.54.100",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:00.739273+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "db5734cb-7c6a-4205-8c3b-d0e0550a2bbd",
+    "alarm_key": "agg-2_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-2",
+    "host_name": "agg-2.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.181.117.40",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:02.837412+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 97
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "b2e3a8b4-7df5-46ec-97fa-c124f1081600",
+    "alarm_key": "pc1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-1",
+    "device_name": "pc1",
+    "host_name": "pc1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.210.150.250",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:04.897801+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "62f6a34f-814c-456d-9e9a-18ddffb6c185",
+    "alarm_key": "agg-2_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-2",
+    "host_name": "agg-2.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.5.219.221",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:07.020357+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "1618d858-75e2-4296-955c-5f63997c7053",
+    "alarm_key": "s5_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.44.182.229",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:09.200064+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 190
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "897f6deb-ef59-4395-af92-b01377535ce7",
+    "alarm_key": "acc-2_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "agg-1",
+    "device_name": "acc-2",
+    "host_name": "acc-2.lab.local",
+    "device_role": "access",
+    "device_ip": "10.190.148.128",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:11.351340+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "f4e53362-ddf3-47b9-9d32-9ff32a84a1b1",
+    "alarm_key": "agg-2_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "core-1",
+    "device_name": "agg-2",
+    "host_name": "agg-2.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.172.244.83",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:13.523665+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "963dfc01-bd6a-43d0-9a4e-d79ae847111f",
+    "alarm_key": "acc-1_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "agg-1",
+    "device_name": "acc-1",
+    "host_name": "acc-1.lab.local",
+    "device_role": "access",
+    "device_ip": "10.20.167.139",
+    "device_interface": "ge-0/0/1",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:45:15.602328+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 107.12,
+      "latency_ms": 275.9,
+      "packet_loss_percent": 2.67
+    },
+    "message": "High CPU 107.12%, Latency 275.9ms"
+  },
+  {
+    "alarm_id": "003cdbaa-5eba-4243-9c47-88b28f427aaa",
+    "alarm_key": "s5_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.7.106.38",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:17.709523+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "0254dccf-c68e-482a-98d6-4bccc54d3e05",
+    "alarm_key": "agg-1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-1",
+    "host_name": "agg-1.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.229.127.155",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:19.792853+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "b365475a-b0fa-42a4-b287-6f7b09496ef6",
+    "alarm_key": "core-1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": null,
+    "device_name": "core-1",
+    "host_name": "core-1.lab.local",
+    "device_role": "core",
+    "device_ip": "10.225.224.249",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:22.050064+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "dc748e0a-0104-4dc0-b658-4c4ba3b52f0c",
+    "alarm_key": "pc5_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "acc-4",
+    "device_name": "pc5",
+    "host_name": "pc5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.165.133.103",
+    "device_interface": "ge-0/0/2",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:45:24.132953+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 82.5,
+      "latency_ms": 265.9,
+      "packet_loss_percent": 3.65
+    },
+    "message": "High CPU 82.5%, Latency 265.9ms"
+  },
+  {
+    "alarm_id": "6cfa7024-0ec2-4e86-9d86-dbb85d0e0e73",
+    "alarm_key": "pc5_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-4",
+    "device_name": "pc5",
+    "host_name": "pc5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.219.63.35",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:26.314633+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "f1c9d58b-9ba5-488e-8b10-882835056066",
+    "alarm_key": "pc6_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-4",
+    "device_name": "pc6",
+    "host_name": "pc6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.117.139.4",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:28.370317+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "6c1d9c69-4c05-4b7c-ac67-d0568f9ffe36",
+    "alarm_key": "s4_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-2",
+    "device_name": "s4",
+    "host_name": "s4.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.247.84.145",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:30.431781+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 24
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "3a1a5de0-acd6-47bd-a95a-333bc9911058",
+    "alarm_key": "s3_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-2",
+    "device_name": "s3",
+    "host_name": "s3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.49.128.98",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:32.503096+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "8673dcb9-96b3-410c-b50c-f4766b60add5",
+    "alarm_key": "acc-4_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "agg-2",
+    "device_name": "acc-4",
+    "host_name": "acc-4.lab.local",
+    "device_role": "access",
+    "device_ip": "10.175.201.94",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:34.573180+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 135
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "c0a6c399-62c2-495d-8d0e-49f3d3bf42f1",
+    "alarm_key": "acc-3_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "agg-2",
+    "device_name": "acc-3",
+    "host_name": "acc-3.lab.local",
+    "device_role": "access",
+    "device_ip": "10.5.37.14",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:36.648815+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "8ba4ac9c-d13a-44b4-bfe2-93e98385aa0b",
+    "alarm_key": "acc-4_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "agg-2",
+    "device_name": "acc-4",
+    "host_name": "acc-4.lab.local",
+    "device_role": "access",
+    "device_ip": "10.235.254.229",
+    "device_interface": "ge-0/0/3",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:45:38.729987+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 96.37,
+      "latency_ms": 250.0,
+      "packet_loss_percent": 2.01
+    },
+    "message": "High CPU 96.37%, Latency 250.0ms"
+  },
+  {
+    "alarm_id": "94c65161-aa4f-41d3-8c24-8f8b284dc6ba",
+    "alarm_key": "s3_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "acc-2",
+    "device_name": "s3",
+    "host_name": "s3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.79.140.165",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:40.801232+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 148
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "3c4a6b80-8eb8-4332-82eb-3675f8eac1de",
+    "alarm_key": "pc1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-1",
+    "device_name": "pc1",
+    "host_name": "pc1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.198.141.67",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:42.858428+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "76ecdc41-bf4b-4e58-8f27-c16af9965034",
+    "alarm_key": "s5_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.146.203.60",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:44.974277+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "3eff43fb-2f79-4b70-8ad3-a5799d767ea2",
+    "alarm_key": "acc-2_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "agg-1",
+    "device_name": "acc-2",
+    "host_name": "acc-2.lab.local",
+    "device_role": "access",
+    "device_ip": "10.150.101.35",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:47.055953+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "a2e2edbc-b20b-42a0-af7e-d4322ccd3fc8",
+    "alarm_key": "core-1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": null,
+    "device_name": "core-1",
+    "host_name": "core-1.lab.local",
+    "device_role": "core",
+    "device_ip": "10.196.146.232",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:49.095671+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "24757649-059e-442b-8b36-69974bfad533",
+    "alarm_key": "s1_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "acc-1",
+    "device_name": "s1",
+    "host_name": "s1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.91.15.254",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:51.211107+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 188
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "8fc47548-75a6-49f9-a447-fd54c0060b9d",
+    "alarm_key": "s6_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "acc-4",
+    "device_name": "s6",
+    "host_name": "s6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.126.180.165",
+    "device_interface": "ge-0/0/1",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:45:53.377558+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 96.27,
+      "latency_ms": 237.4,
+      "packet_loss_percent": 3.75
+    },
+    "message": "High CPU 96.27%, Latency 237.4ms"
+  },
+  {
+    "alarm_id": "d56f48ac-f390-4a5e-9b46-347182e92ad2",
+    "alarm_key": "acc-3_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "agg-2",
+    "device_name": "acc-3",
+    "host_name": "acc-3.lab.local",
+    "device_role": "access",
+    "device_ip": "10.93.104.25",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:55.496763+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 156
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "c89137d2-83a0-4191-923a-51d607baf855",
+    "alarm_key": "pc2_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-2",
+    "device_name": "pc2",
+    "host_name": "pc2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.87.167.113",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:45:57.588003+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "97645a47-f03e-4959-b1fe-434b27a1d508",
+    "alarm_key": "s2_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-1",
+    "device_name": "s2",
+    "host_name": "s2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.44.40.41",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:45:59.659187+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 167
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "483eee61-1067-4838-b154-6beb8589758c",
+    "alarm_key": "pc5_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-4",
+    "device_name": "pc5",
+    "host_name": "pc5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.203.67.229",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:01.795726+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "2845071b-5dec-41a9-bac2-3b04c9dd71dc",
+    "alarm_key": "acc-1_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "agg-1",
+    "device_name": "acc-1",
+    "host_name": "acc-1.lab.local",
+    "device_role": "access",
+    "device_ip": "10.254.191.244",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:03.887247+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 133
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "f1b2d698-1a26-41c6-8661-bac57626014e",
+    "alarm_key": "pc5_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-4",
+    "device_name": "pc5",
+    "host_name": "pc5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.108.198.81",
+    "device_interface": "ge-0/0/1",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:05.940635+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "f40c4fd1-ad18-404d-8483-8d0f2b597936",
+    "alarm_key": "pc5_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc5",
+    "host_name": "pc5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.217.168.235",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:08.052160+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "c4803c30-b767-4a1a-97d9-b8a041c4d383",
+    "alarm_key": "acc-2_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "agg-1",
+    "device_name": "acc-2",
+    "host_name": "acc-2.lab.local",
+    "device_role": "access",
+    "device_ip": "10.114.95.4",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:10.153336+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "2fe05abe-4da4-478a-855b-e029ddf61b17",
+    "alarm_key": "pc4_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-3",
+    "device_name": "pc4",
+    "host_name": "pc4.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.252.229.113",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:12.272041+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 45
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "12434751-9956-4ad7-a288-56c871f7fb85",
+    "alarm_key": "acc-2_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "agg-1",
+    "device_name": "acc-2",
+    "host_name": "acc-2.lab.local",
+    "device_role": "access",
+    "device_ip": "10.191.243.97",
+    "device_interface": "ge-0/0/3",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:46:14.334923+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 91.57,
+      "latency_ms": 305.3,
+      "packet_loss_percent": 2.86
+    },
+    "message": "High CPU 91.57%, Latency 305.3ms"
+  },
+  {
+    "alarm_id": "37fb7300-72a1-4057-8027-617c27bf361c",
+    "alarm_key": "agg-1_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-1",
+    "host_name": "agg-1.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.57.166.232",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:16.384421+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "4448fe8a-9f8f-42e6-b43d-073a40db2c4a",
+    "alarm_key": "pc6_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-4",
+    "device_name": "pc6",
+    "host_name": "pc6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.224.249.166",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:18.422358+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "ed5806a0-8122-4c2f-83f3-1953a8f8a284",
+    "alarm_key": "agg-1_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "core-1",
+    "device_name": "agg-1",
+    "host_name": "agg-1.lab.local",
+    "device_role": "aggregation",
+    "device_ip": "10.132.63.22",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:20.504499+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 69
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "6c1187f2-cd32-46fc-8bc6-fecd194251b7",
+    "alarm_key": "acc-1_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "agg-1",
+    "device_name": "acc-1",
+    "host_name": "acc-1.lab.local",
+    "device_role": "access",
+    "device_ip": "10.12.179.86",
+    "device_interface": "ge-0/0/2",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:46:22.552784+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 98.05,
+      "latency_ms": 194.7,
+      "packet_loss_percent": 2.16
+    },
+    "message": "High CPU 98.05%, Latency 194.7ms"
+  },
+  {
+    "alarm_id": "77dd4102-e6c7-4673-a74e-ea67719886a7",
+    "alarm_key": "s6_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "acc-4",
+    "device_name": "s6",
+    "host_name": "s6.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.240.0.53",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:24.584918+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 42
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "29acab67-1e67-4fa8-a8d8-bd52dda5a8b2",
+    "alarm_key": "pc1_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-1",
+    "device_name": "pc1",
+    "host_name": "pc1.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.95.206.50",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:26.639173+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 199
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "dc60e0d6-4076-41a4-bd48-43883bb7c5c4",
+    "alarm_key": "acc-4_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "agg-2",
+    "device_name": "acc-4",
+    "host_name": "acc-4.lab.local",
+    "device_role": "access",
+    "device_ip": "10.223.131.238",
+    "device_interface": "ge-0/0/1",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:46:28.708784+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 107.15,
+      "latency_ms": 297.5,
+      "packet_loss_percent": 3.17
+    },
+    "message": "High CPU 107.15%, Latency 297.5ms"
+  },
+  {
+    "alarm_id": "5b39b594-72ab-470d-a43e-084c2ab9836a",
+    "alarm_key": "acc-4_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "agg-2",
+    "device_name": "acc-4",
+    "host_name": "acc-4.lab.local",
+    "device_role": "access",
+    "device_ip": "10.4.255.82",
+    "device_interface": "ge-0/0/1",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:46:30.739516+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 98.08,
+      "latency_ms": 206.2,
+      "packet_loss_percent": 2.69
+    },
+    "message": "High CPU 98.08%, Latency 206.2ms"
+  },
+  {
+    "alarm_id": "4c3b7976-7673-4b5f-b5a6-4a2438eccaaf",
+    "alarm_key": "s2_power_failure",
+    "alarm_type": "power_failure",
+    "parent_device": "acc-1",
+    "device_name": "s2",
+    "host_name": "s2.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.6.88.129",
+    "device_interface": "ge-0/0/3",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:32.771096+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%POWER-1-FAILURE: Power supply failure"
+    },
+    "message": "%POWER-1-FAILURE: Power supply failure"
+  },
+  {
+    "alarm_id": "dd6c1972-9b2e-4c16-ac82-0b9354645d0c",
+    "alarm_key": "s5_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.126.195.233",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:34.801795+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 58
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "a507c569-288d-44c2-8b86-ddb0c1375617",
+    "alarm_key": "s3_config_issue",
+    "alarm_type": "config_issue",
+    "parent_device": "acc-2",
+    "device_name": "s3",
+    "host_name": "s3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.132.81.133",
+    "device_interface": "ge-0/0/2",
+    "source": "syslog",
+    "createdAt": "2026-05-07T11:46:36.840266+00:00",
+    "severity": "critical",
+    "syslog": {
+      "message": "%SYS-5-CONFIG_I: Configured from console"
+    },
+    "message": "%SYS-5-CONFIG_I: Configured from console"
+  },
+  {
+    "alarm_id": "73d9d3ff-e215-4022-9f9f-fa321029e047",
+    "alarm_key": "s3_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-2",
+    "device_name": "s3",
+    "host_name": "s3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.121.125.25",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:38.865165+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 133
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "7af1016b-8f27-4f2c-819d-6c546b28d2d6",
+    "alarm_key": "s5_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-3",
+    "device_name": "s5",
+    "host_name": "s5.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.79.112.83",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:40.889603+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 104
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "1b99ea73-a40d-4e98-8af0-12f82781b28c",
+    "alarm_key": "acc-2_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "agg-1",
+    "device_name": "acc-2",
+    "host_name": "acc-2.lab.local",
+    "device_role": "access",
+    "device_ip": "10.88.172.216",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:42.913401+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 112
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "e5e2824b-9f05-4f6a-8fa9-6605ca855cc5",
+    "alarm_key": "pc3_performance_degradation",
+    "alarm_type": "performance_degradation",
+    "parent_device": "acc-3",
+    "device_name": "pc3",
+    "host_name": "pc3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.90.230.18",
+    "device_interface": "ge-0/0/2",
+    "source": "telemetry",
+    "createdAt": "2026-05-07T11:46:44.943974+00:00",
+    "severity": "warning",
+    "telemetry": {
+      "cpu_utilization": 78.7,
+      "latency_ms": 311.8,
+      "packet_loss_percent": 2.03
+    },
+    "message": "High CPU 78.7%, Latency 311.8ms"
+  },
+  {
+    "alarm_id": "7aea90be-3749-4a1b-80b3-26cdea36f3e8",
+    "alarm_key": "pc3_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-3",
+    "device_name": "pc3",
+    "host_name": "pc3.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.136.122.34",
+    "device_interface": "ge-0/0/2",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:46.969326+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/1",
+      "ifOperStatus": "down",
+      "ifInErrors": 24
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "62da2064-9f9f-4906-819a-a262d0eaea37",
+    "alarm_key": "s4_link_failure",
+    "alarm_type": "link_failure",
+    "parent_device": "acc-2",
+    "device_name": "s4",
+    "host_name": "s4.lab.local",
+    "device_role": "edge",
+    "device_ip": "10.214.226.214",
+    "device_interface": "ge-0/0/1",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:49.033859+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/2",
+      "ifOperStatus": "down",
+      "ifInErrors": 126
+    },
+    "message": "SNMP trap received - interface issue"
+  },
+  {
+    "alarm_id": "ec3e2530-69ee-4310-aac4-e5f3aa7acd97",
+    "alarm_key": "acc-3_hardware_failure",
+    "alarm_type": "hardware_failure",
+    "parent_device": "agg-2",
+    "device_name": "acc-3",
+    "host_name": "acc-3.lab.local",
+    "device_role": "access",
+    "device_ip": "10.77.83.67",
+    "device_interface": "ge-0/0/3",
+    "source": "snmp",
+    "createdAt": "2026-05-07T11:46:51.076942+00:00",
+    "severity": "critical",
+    "snmp": {
+      "ifName": "ge-0/0/3",
+      "ifOperStatus": "down",
+      "ifInErrors": 100
+    },
+    "message": "SNMP trap received - interface issue"
+  }
+]

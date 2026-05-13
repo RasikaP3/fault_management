@@ -1,0 +1,256 @@
+services:
+
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.5.0
+    container_name: zookeeper
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    ports:
+      - "2181:2181"
+
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: kafka
+    depends_on:
+      - zookeeper
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    healthcheck:
+      test: ["CMD", "bash", "-c", "nc -z localhost 9092"]
+      interval: 10s
+      timeout: 5s
+      retries: 10  
+
+  mongodb:
+    image: mongo:6.0
+    container_name: mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+      - ./mongo-init:/docker-entrypoint-initdb.d
+
+  fault-generation:
+    build:
+      context: ./services/fault-generation
+    container_name: fault-generation
+    environment:
+      KAFKA_BROKER: kafka:9092
+      TOPIC_NAME: rawEvents
+      ACK_TOPIC: faultAckEvents
+    depends_on:
+      kafka:
+        condition: service_healthy
+    volumes:
+      - ./services/fault-generation/app/data:/app/app/data
+    restart: unless-stopped
+
+  orchestration-agent:
+    build:
+      context: ./services/orchestration-agent
+    container_name: orchestration-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+
+      RAW_TOPIC: rawEvents
+      COMMUNICATION_1_TOPIC: communication1Events
+      COMMUNICATION_2_TOPIC: communication2Events
+      COMMUNICATION_3_TOPIC: communication3Events
+
+      MONITORING_TOPIC: monitoringTopic
+      SUPPRESSION_TOPIC: suppressionInputEvents
+      INCIDENT_TOPIC: incidentEvents
+      FINAL_STATUS_TOPIC: finalStatusEvents
+
+      FAULT_ACK_TOPIC: faultAckEvents
+      COMMUNICATION_1_ACK_TOPIC: communication1AckEvents
+      COMMUNICATION_2_ACK_TOPIC: communication2AckEvents
+      COMMUNICATION_3_ACK_TOPIC: communication3AckEvents
+
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/orchestration-agent/app/data:/app/app/data
+    restart: unless-stopped
+
+  monitoring-agent:
+    build:
+      context: ./services/monitoring-agent
+    container_name: monitoring-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+      MONITORING_TOPIC: monitoringTopic
+      STRUCTURED_TOPIC: enrichedEvents
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/monitoring-agent/app/data:/app/app/data
+    restart: unless-stopped 
+
+  classification-agent:
+    build:
+      context: ./services/classification-agent
+    container_name: classification-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+      INPUT_TOPIC: enrichedEvents
+      OUTPUT_TOPIC: classifiedalarms
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/classification-agent/app/data:/app/app/data
+    restart: unless-stopped  
+
+  communication-agent:
+    build:
+      context: ./services/communication-agent
+    container_name: communication-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+
+      CLASSIFIED_TOPIC: classifiedalarms
+      COMMUNICATION_1_OUTPUT_TOPIC: communication1Events
+      COMMUNICATION_1_ACK_TOPIC: communication1AckEvents
+
+      SUPPRESSION_TOPIC: suppressionEvents
+      COMMUNICATION_2_OUTPUT_TOPIC: communication2Events
+      COMMUNICATION_2_ACK_TOPIC: communication2AckEvents
+
+      DISPATCH_COMPLETED_TOPIC: dispatchCompletedEvents
+      COMMUNICATION_3_OUTPUT_TOPIC: communication3Events
+      COMMUNICATION_3_ACK_TOPIC: communication3AckEvents
+
+      FINAL_STATUS_TOPIC: finalStatusEvents
+
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+      NOC_LANGUAGE: English
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/communication-agent/app/data:/app/app/data
+    restart: unless-stopped
+  suppression-agent:
+    build:
+      context: ./services/suppression-agent
+    container_name: suppression-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+      INPUT_TOPIC: suppressionInputEvents   # ✅ FIX HERE
+      OUTPUT_TOPIC: suppressionEvents
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/suppression-agent/app/data:/app/app/data
+    restart: unless-stopped
+
+  incident-agent:
+    build:
+      context: ./services/incident-agent
+    container_name: incident-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+      INCIDENT_INPUT_TOPIC: incidentEvents
+      TICKET_TOPIC: ticketEvents
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+      NOC_LANGUAGE: English
+      NVIDIA_API_KEY: ${NVIDIA_API_KEY}
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/incident-agent/app/data:/app/app/data
+    restart: unless-stopped
+
+  ticket-agent:
+    build:
+      context: ./services/ticket-agent
+    container_name: ticket-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+      INPUT_TOPIC: ticketEvents
+      DISPATCH_TOPIC: dispatchEvents
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/ticket-agent/app/data:/app/app/data
+    restart: unless-stopped
+
+  ticket-dispatch-agent:
+    build:
+      context: ./services/ticket-dispatch-agent
+    container_name: ticket-dispatch-agent
+    environment:
+      KAFKA_BROKER: kafka:9092
+      INPUT_TOPIC: dispatchEvents
+      OUTPUT_TOPIC: dispatchCompletedEvents
+      FIELD_FORCE_TOPIC: fieldForceEvents
+      DISPATCH_ACK_TOPIC: dispatchAckEvents
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mongodb:
+        condition: service_started
+    volumes:
+      - ./services/ticket-dispatch-agent/app/data:/app/app/data
+    restart: unless-stopped
+    
+  api-gateway:
+    build:
+      context: ./services/api-gateway
+    container_name: api-gateway
+    ports:
+      - "8000:8000"
+    environment:
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: noc_alarm_system
+      KAFKA_BROKER: kafka:9092
+    depends_on:
+      mongodb:
+        condition: service_started
+      kafka:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+    mongo_data:
